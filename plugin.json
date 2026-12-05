@@ -9,7 +9,8 @@
   },
   "homepage": "https://idun.blue",
   "repository": "https://github.com/idunblue/idun-blue-plugin",
-  "license": "UNLICENSED",
+  "privacyPolicyUrl": "https://idunblue.com/en/legal/privacy/",
+  "license": "MIT",
   "keywords": [
     "idun",
     "creator",
@@ -21,7 +22,7 @@
       "interface": {
         "displayName": "Idun Blue",
         "shortDescription": "Operate an Idun Blue creator workspace",
-        "longDescription": "Courses, pages, offers, email sequences and launches through current Idun Blue MCP contracts. Studio supplies project setups with a connection bound to one workspace.",
+        "longDescription": "Courses, pages, offers, email series and launches through current Idun Blue MCP contracts. Studio supplies project setups with a connection bound to one workspace.",
         "developerName": "Idunblue AB",
         "category": "Productivity",
         "capabilities": [
@@ -30,7 +31,7 @@
         ],
         "websiteURL": "https://idun.blue",
         "defaultPrompt": [
-          "Skapa ett erbjudande, en säljsida och en välkomstsekvens för min workshop",
+          "Skapa ett erbjudande, en säljsida och en välkomstserie för min workshop",
           "Read my Idun workspace manifest and tell me what is live"
         ]
       }

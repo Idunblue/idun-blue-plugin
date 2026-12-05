@@ -8,7 +8,8 @@
   },
   "homepage": "https://idun.blue",
   "repository": "https://github.com/idunblue/idun-blue-plugin",
-  "license": "UNLICENSED",
+  "privacyPolicyUrl": "https://idunblue.com/en/legal/privacy/",
+  "license": "MIT",
   "keywords": [
     "idun",
     "creator",
