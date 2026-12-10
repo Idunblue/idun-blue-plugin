@@ -1,19 +1,24 @@
 {
   "name": "idun-blue",
   "version": "4.19.0",
-  "description": "Operate an Idun Blue creator workspace through live MCP contracts and a small, stable entry skill. For an isolated workspace connection, use the project setup in Studio.",
+  "description": "Build and run your creator business in Idun Blue: courses, websites, offers, email and members, as private drafts you approve. Connects to your workspace through the Idun Blue MCP server.",
   "author": {
     "name": "Idunblue AB",
-    "url": "https://idun.blue"
+    "url": "https://idunblue.com"
   },
-  "homepage": "https://idun.blue",
+  "homepage": "https://idunblue.com",
   "repository": "https://github.com/idunblue/idun-blue-plugin",
   "privacyPolicyUrl": "https://idunblue.com/en/legal/privacy/",
+  "termsOfServiceUrl": "https://idunblue.com/en/legal/terms/",
+  "supportUrl": "https://idunblue.com/en/support/",
+  "documentationUrl": "https://idunblue.com/en/help/local-ai-idun-blue/",
   "license": "MIT",
   "keywords": [
     "idun",
     "creator",
     "courses",
+    "websites",
+    "email",
     "mcp"
   ]
 }
