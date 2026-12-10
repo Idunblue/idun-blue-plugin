@@ -1,6 +1,6 @@
 ---
 name: idun-blue
-description: Work in an Idun Blue creator workspace through its connected MCP: courses, pages, offers, email, people and saved work. Read current contracts before acting.
+description: "Work in an Idun Blue creator workspace through its connected MCP: courses, pages, offers, email, people and saved work. Read current contracts before acting."
 ---
 
 # Idun Blue
