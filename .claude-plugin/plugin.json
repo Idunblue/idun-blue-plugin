@@ -1,0 +1,19 @@
+{
+  "name": "idun-blue",
+  "displayName": "Idun Blue",
+  "version": "4.20.0",
+  "description": "Work with courses, pages, offers and email drafts in your Idun Blue workspace.",
+  "author": {
+    "name": "Idunblue AB",
+    "url": "https://idunblue.com"
+  },
+  "homepage": "https://idunblue.com/en/",
+  "repository": "https://github.com/idunblue/idun-blue-plugin",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://idunblue.com/en/help/local-ai-idun-blue/",
+  "supportUrl": "https://idunblue.com/en/support/",
+  "privacyPolicyUrl": "https://idunblue.com/en/legal/privacy/",
+  "termsOfServiceUrl": "https://idunblue.com/en/legal/terms/",
+  "license": "MIT",
+  "keywords": ["idun", "creator", "courses", "websites", "email"]
+}
